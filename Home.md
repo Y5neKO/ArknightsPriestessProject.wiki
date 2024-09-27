@@ -22,11 +22,16 @@
 
 主要用以调度各项功能和任务
 
+![image](https://github.com/user-attachments/assets/8bf2620c-8c45-4270-944b-e0f7ae9e0da3)
 
 - EYESOFPRIESTESS
 
 实时查看当前截图状态
 
+![image](https://github.com/user-attachments/assets/6d81830d-0d1f-49b7-9ef5-e181b160d5aa)
+
 - 日志
 
 显示AKP的运行日志
+
+![image](https://github.com/user-attachments/assets/3d251669-ad39-4f45-89ab-03d454200d39)
